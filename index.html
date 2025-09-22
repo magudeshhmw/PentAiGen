@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PentAIGen - Revolutionary AI Financial OS</title>
+    <!-- Updated Title for SEO -->
+    <title>PentAIGen | Revolutionary AI Financial OS for Personal Finance</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="PentAIGen is a revolutionary AI financial operating system that unifies all your financial services—payments, investments, and taxes—into one intelligent, multi-agent platform. Easily manage your entire financial life with personalized insights and automated actions.">
+    <meta name="keywords" content="PentAIGen, AI, fintech, financial OS, personal finance, investment, payment, tax, Tamil Nadu, Zerodha, Google Pay, money management, Zerodha, Groww, UPI, credit, loan">
+    
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -72,6 +78,23 @@
         .animate-on-scroll { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
         .animate-on-scroll.in-view { opacity: 1; transform: translateY(0); }
 
+        /* Custom scrollbar styles */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b; /* slate-800 */
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #475569; /* slate-600 */
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b; /* slate-500 */
+        }
     </style>
 </head>
 <body class="bg-slate-900 text-white">
@@ -98,6 +121,10 @@
                 <a href="#impact" class="text-gray-300 hover:text-white transition-colors duration-300">Impact</a>
                 <a href="#technology" class="text-gray-300 hover:text-white transition-colors duration-300">Technology</a>
             </div>
+            <!-- Google Search Bar -->
+            <form action="https://www.google.com/search" method="get" target="_blank" class="hidden md:block">
+                <input type="text" name="q" placeholder="Search Google..." class="w-48 bg-slate-700/50 text-gray-200 px-4 py-2 rounded-full border border-slate-600 focus:outline-none focus:border-blue-500 transition-colors duration-300">
+            </form>
             <button class="md:hidden">
                 <svg class="w-6 h-6 text-gray-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
                     <path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
